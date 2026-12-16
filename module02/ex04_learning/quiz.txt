@@ -1,0 +1,21 @@
+QUIZ - Comparing Fractions
+
+1. Which is bigger: 1/2 or 1/4? Why?
+✅ correct: 1/2 is bigger, because dividing into 2 gives bigger pieces than dividing into 4.
+❌ wrong: 1/4 is bigger because 4 is more than 2. Correction: Bigger denominator means smaller pieces.
+
+2. Which is bigger: 2/3 or 3/5? Explain in your own words.
+✅ correct: 2/3 is bigger. 2/3 of 30 = 20, 3/5 of 30 = 18, and 20 > 18.
+❌ wrong: 3/5 is bigger because 3 is more than 2. Correction: The pieces are different sizes, 2 big pieces give more than 3 small pieces.
+
+3. Sara eats 2/3 of a chocolate bar. Ali eats 3/5 of the SAME chocolate bar. Who eats more?
+✅ correct: Sara eats more.
+❌ wrong: Ali eats more. Correction: 2/3 is bigger than 3/5 when the bars are the same size.
+
+4. You have 30 JD. What is 2/3 of 30 JD? What is 3/5 of 30 JD?
+✅ correct: 2/3 of 30 = 20 JD, 3/5 of 30 = 18 JD.
+❌ wrong: 2/3 = 2 JD and 3/5 = 3 JD. Correction: First divide 30, then multiply: 30 / 3 = 10, 10 x 2 = 20.
+
+5. True or False: We can compare fractions even if they refer to different-sized wholes.
+✅ correct: False. We can only compare fractions when they refer to the same-sized whole.
+❌ wrong: True. Correction: If the wholes are different sizes, the comparison does not make sense.

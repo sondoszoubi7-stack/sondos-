@@ -1,0 +1,56 @@
+-Tool used:chat gpt
+
+first message:
+
+-original prompt:
+*write an email for my boss
+
+-Result:
+It asked me for information about the message to help me write the email.
+I stopped there and asked it another question without giving any details.
+
+-improved prompt:
+*Write a polite and formal email to my manager at work, Marek. Ask him how Lumio's move to Magrathea will work: what is the exact date and time, what does everyone have to prepare, who has to attend, and what is covered by the company. Keep it short, clear and professional.
+
+-Result:
+The email he prepared was formal and polite, just as I asked. It explained the reasons in a smooth way and clarified everything that was needed.
+
+- What made the difference:
+
+The first time, I didn't give it any context, so it couldn't write a proper email.
+The second time, I gave it all the details, and it wrote exactly what I needed. It was much better.
+
+second message:
+
+-original prompt:
+*dinner idea
+
+-Result:
+In the same email chat, it treated it as details for the email I wanted to write, and wrote me an email about the dinner idea. But when I opened a new chat, it gave me a recipe for a specific dish.
+
+-improved prompt:
+*Suggest a quick dinner idea for my family of 4, including 2 children. One of us has an allergy to [allergy], so the meal must be safe and free from it. It should be quick to make between two moving boxes because I am currently moving, with simple ingredients, cheap and kid-friendly. Give me the ingredients and the steps in a list.
+
+-Result:
+For dinner, he gave me a light meal that is suitable for children and quick to prepare. He also gave me notes to consider about Sam's allergy and suggested a side dish.
+
+- What made the difference:
+For the retirement salary, I explained why I needed the info and that it had to be explained in a simple way for a young person. That helped it give me a much clearer answer.
+
+last message:
+
+-original prompt:
+*explain pension.
+
+Result:
+In his last message, he explained what a pension means in a simple way so I could get it. He gave me an example to make it clearer, and then he listed 
+the different types at the end
+
+-improved prompt:
+*Explain what a pension is in a very simple way to my 9-year-old son, who is asking why his grandmother, who worked for many years, has now stopped working. Use simple words and one short example.
+-Result:
+He explained it in a simple and kind way that a 9-year-old child can understand, using a simple example about a teacher. He made him understand why his grandmother stopped working, so she can rest and enjoy her time with her family.
+
+- What made the difference:
+
+For the salary, I explained why I needed the information about the retirement salary, and I told it that it would be explained to a young person.

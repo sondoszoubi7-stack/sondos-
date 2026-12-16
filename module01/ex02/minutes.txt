@@ -1,0 +1,30 @@
+MINUTES — AUBE Marketing Launch
+- Date: Today, 14:02 (file: meeting_today_14h02.m4a)
+- Participants: Project Manager (Speaker 1), Marek (Speaker 2), Leo (Speaker 3), Sofia (Speaker 4)
+
+DECISIONS
+- Retail price: 79 euros for the bedside lamp, not 89 euros.
+- Photo shoot: in 14 days, not 11 days.
+- Advertising budget: 12,000 euros proposed instead of 15,000 euros, subject to Finance approval.
+- Advertising channels: Sub Ether Network and inserts in The Hitchhiker's Guide to the Galaxy.
+- Influencer strategy: decision postponed until the advertising budget is approved.
+- Photos for launch visuals must be delivered within 3 weeks.
+- Matt brass prototypes must be ready before the photo shoot.
+
+ACTIONS
+| What | Who | By when |
+|------|-----|---------|
+| Produce matt brass prototypes | Thomas | In 9 days |
+| Write the photo shoot brief | Sofia | Within 1 week |
+| Confirm photographer availability | Project Manager | As soon as possible |
+| Hold the photo shoot | Sofia / Photographer | In 14 days |
+| Deliver photos for launch visuals | Photographer / Sofia | Within 3 weeks |
+| Prepare revised advertising budget breakdown (12,000 euros) | Leo | In 4 days |
+| Obtain Finance approval for advertising budget | Marek | In 8 days |
+| Send influencer list with cost estimates | Leo | In 8 days |
+| Decide on influencer strategy | Marek + Team | After budget approval |
+
+OPEN ISSUES
+- Finance approval of the 12,000 euros advertising budget is still pending.
+- Influencer selection not decided: pay them or just send them lamps?
+- Influencer strategy depends on the approved advertising budget.

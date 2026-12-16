@@ -1,0 +1,95 @@
+FOOD SPOTTED IN THE FRIDGE
+
+- Skyr yogurt
+- Regular yogurt
+- St Moret cheese
+- Other cheese products
+- Eggs
+- Ground meat
+- Cold cuts
+- Strawberries
+- Red and green grapes
+- Apples
+- Pears
+- Oranges
+- Pineapple chunks
+- Cherry tomatoes
+- Lettuce
+- Grated carrots
+- Whole carrots
+- Red bell pepper
+- Green bell pepper
+- Green leafy vegetables
+- Prepared salads
+- Olives
+- Pickles
+- Ketchup
+- Mustard
+- Mayonnaise
+- Jam
+- Cow's milk
+- Almond milk
+- Orange juice
+- Coca-Cola
+- Mineral water
+- Actimel drinks
+
+
+DINNERS FOR THE NEXT 5 DAYS
+
+| Day   | Dish                                     | People | Fridge items used                                  | Preparation time |
+|-------|------------------------------------------|--------|----------------------------------------------------|------------------|
+| Day 1 | Pasta with ground meat and tomato sauce  | 4      | Ground meat, cherry tomatoes, cheese               | 30 minutes       |
+| Day 2 | Turkey and cheese vegetable wraps        | 4      | Cold cuts, lettuce, carrots, tomatoes, cheese      | 15 minutes       |
+| Day 3 | Chicken and vegetable rice(Nut-free)     | 5      | Carrots, bell peppers, lettuce, tomatoes           | 30 minutes       |
+| Day 4 | Mini vegetable and cheese pizzas         | 4      | Cheese, cherry tomatoes, bell peppers, olives      | 25 minutes       |
+| Day 5 | Cheese and vegetable shakshuka           | 4      | Eggs, tomatoes, bell peppers, cheese               | 20 minutes       |
+
+
+SHOPPING LIST
+
+Aisle: Meat and Poultry
+| Item                  | Estimated price (JOD) |
+|-----------------------|-----------------------|
+| Fresh chicken (900 g) | 5.00                  |
+
+Aisle: Bakery
+| Item             | Estimated price (JOD) |
+|------------------|-----------------------|
+| Tortilla wraps   | 1.50                  |
+| Small pita bread | 1.50                  |
+
+Aisle: Rice and Pasta
+| Item          | Estimated price (JOD) |
+|---------------|-----------------------|
+| Pasta (500 g) | 0.75                  |
+| Rice (1 kg)   | 1.50                  |
+
+Aisle: Canned Goods
+| Item          | Estimated price (JOD) |
+|---------------|-----------------------|
+| Tomato sauce  | 1.00                  |
+
+Aisle: Vegetables
+| Item            | Estimated price (JOD) |
+|-----------------|-----------------------|
+| Onions (1 kg)   | 0.70                  |
+| Garlic          | 0.25                  |
+| Lemons (500 g)  | 0.50                  |
+
+Aisle: Dairy and Eggs
+| Item                 | Estimated price (JOD) |
+|----------------------|-----------------------|
+| Eggs (6 pieces)      | 1.20                  |
+| Mozzarella cheese    | 2.50                  |
+
+Aisle: Cooking Essentials
+| Item           | Estimated price (JOD) |
+|----------------|-----------------------|
+| Vegetable oil  | 2.00                  |
+| Salt           | 0.30                  |
+| Black pepper   | 0.50                  |
+| Paprika        | 0.50                  |
+| Oregano        | 0.50                  |
+
+Total:[ 20.20 JOD]

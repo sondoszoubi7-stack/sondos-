@@ -1,0 +1,49 @@
+1. SPENDING BY CATEGORY
+| Category | 3 months ago | 2 months ago | Last month | Total |
+|----------|--------------|--------------|------------|-------|
+| Rent | 2,050.00 | 2,050.00 | 2,050.00 | 6,150.00 |
+| Groceries | 570.95 | 847.60 | 578.60 | 1,997.15 |
+| Transport | 224.40 | 268.80 | 224.40 | 717.60 |
+| Insurance | 134.00 | 134.00 | 134.00 | 402.00 |
+| Entertainment | 46.00 | 304.00 | 0.00 | 350.00 |
+| Utilities | 95.40 | 102.10 | 88.60 | 286.10 |
+| Telecom | 85.00 | 85.00 | 85.00 | 255.00 |
+| Dining | 186.00 | 0.00 | 72.00 | 258.00 |
+| School | 0.00 | 38.90 | 197.60 | 236.50 |
+| Subscriptions | 35.97 | 35.97 | 68.96 | 140.90 |
+| Fitness | 45.00 | 45.00 | 45.00 | 135.00 |
+| Moving | 0.00 | 0.00 | 54.90 | 54.90 |
+| Health | 23.80 | 0.00 | 15.40 | 39.20 |
+| Total | 3,496.52 | 3,911.37 | 3,614.46 | 11,022.35 |
+
+2. ANOMALIES
+| Date | Label | Amount (€) | Problem |
+|------|-------|------------|---------|
+| Every month, day 12 | STREAMGALAXY | 12.99 | Duplicate charge every month |
+| 2 months ago, day 14 | HYPERION SUPERMARKET | 132.40 | Identical transaction twice, same day |
+| Last month, day 12 | STREAMGALAXY | 15.99 | Price increased from 12.99 to 15.99 |
+| 2 months ago, day 27 | FUEL ORBITAL STATION 7 | 112.80 | Fuel spike, normally 68.40 |
+
+3. SAVINGS
+| Saving | Calculation | Gain over a year (€) |
+|--------|-------------|----------------------|
+| Reduced rent in Magrathea | (2,050 - 1,650) x 12 | 4,800.00 |
+| Cancel duplicate StreamGalaxy | 12.99 x 12 | 155.88 |
+| Cancel GALACTIC PRIME if not used | 29.99 x 12 | 359.88 |
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item | Monthly amount (€) | Comment |
+|-----------|--------------------|---------|
+| Rent | 1,650.00 | New Magrathea rent |
+| Parking | 60.00 | Monthly parking |
+| Electricity | 95.37 | Historical average |
+| Insurance | 134.00 | Combined insurance |
+| Telecom | 85.00 | Broadband and phone |
+| Transport and fuel | 179.20 | Historical average, excluding parking |
+| Groceries | 621.58 | Average without duplicate 132.40 |
+| Subscriptions | 46.97 | Review duplicate charges |
+| Fitness | 45.00 | Monthly membership |
+| Dining | 86.00 | Historical average |
+| Entertainment | 116.67 | Historical average |
+| Health | 13.07 | Historical average |
+| Total | 3,132.86 |  |
